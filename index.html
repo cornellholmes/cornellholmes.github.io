@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cornell Holmes's academic homepage with a curriculum vitae, papers and preprints, teaching, and talks.">
+    <title>Cornell Holmes | Mathematics</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --paper: #fff;
+        --ink: #1c2834;
+        --secondary: #485868;
+        --link: #234a75;
+        --rule: #d8e0e7;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --paper: #171a1e;
+          --ink: #edf0f3;
+          --secondary: #b9c2cc;
+          --link: #adcaf1;
+          --rule: #3a4552;
+        }
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font: 1.125rem/1.6 Charter, "Bitstream Charter", Georgia, serif;
+      }
+
+      main {
+        max-width: 51rem;
+        margin-inline: auto;
+        padding: clamp(2.5rem, 7vw, 4.5rem) clamp(1.25rem, 5vw, 2.75rem) 4rem;
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+        line-height: 1.25;
+      }
+
+      h1 {
+        font-size: clamp(2.5rem, 6.5vw, 3.75rem);
+        font-weight: 600;
+        line-height: 1.1;
+        letter-spacing: -0.045em;
+      }
+
+      h2 {
+        font-size: 1.65rem;
+        font-weight: 600;
+      }
+
+      h3 {
+        font-size: 1.15rem;
+        font-weight: 600;
+      }
+
+      a {
+        color: var(--link);
+        text-decoration-thickness: 0.06em;
+        text-underline-offset: 0.18em;
+      }
+
+      a:hover {
+        text-decoration-thickness: 0.1em;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--link);
+        outline-offset: 4px;
+      }
+
+      .masthead {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) clamp(8rem, 29%, 15rem);
+        align-items: center;
+        gap: clamp(1.25rem, 5vw, 3.5rem);
+      }
+
+      .bio {
+        max-width: 31rem;
+        margin-top: 1.15rem;
+      }
+
+      .bio p {
+        margin: 0;
+      }
+
+      .bio p + p {
+        margin-top: 0.65rem;
+      }
+
+      .header-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1rem;
+        margin-top: 1.25rem;
+        font: 600 0.9375rem/1.5 system-ui, sans-serif;
+      }
+
+      .portrait,
+      .talk-photo {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 0.3rem;
+      }
+
+      .talk-photo {
+        margin-top: 0.95rem;
+      }
+
+      @media (max-width: 28rem) {
+        .masthead {
+          grid-template-columns: 1fr;
+        }
+
+        .portrait {
+          max-width: 11rem;
+        }
+      }
+
+      main > section {
+        margin-top: 2.75rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--rule);
+      }
+
+      .entries {
+        display: grid;
+        gap: 1.45rem;
+        margin: 1.2rem 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .entry-heading {
+        display: grid;
+        gap: 0.25rem 1.25rem;
+      }
+
+      .entry-date,
+      .entry-details {
+        color: var(--secondary);
+        font-size: 1rem;
+        line-height: 1.5;
+      }
+
+      .entry-details {
+        margin: 0.3rem 0 0;
+      }
+
+      .entry-details span {
+        display: block;
+      }
+
+      @media (min-width: 42rem) {
+        .entry-heading {
+          grid-template-columns: minmax(0, 1fr) max-content;
+          align-items: baseline;
+        }
+
+        .entry-date {
+          text-align: right;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header class="masthead">
+        <div>
+          <h1>Cornell Holmes</h1>
+          <div class="bio">
+            <p>
+              I have a B.A./M.A. in Mathematics from
+              <a href="https://math.jhu.edu/">Johns Hopkins University</a>.
+            </p>
+            <p>
+              Before starting graduate school in fall 2027, I will be a research intern in Liron Speyer’s
+              <a href="https://www.oist.jp/research/research-units/representations">Representation Theory and Algebraic Combinatorics Unit</a>
+              at the Okinawa Institute of Science and Technology (OIST).
+            </p>
+          </div>
+          <nav class="header-links" aria-label="Homepage links">
+            <a href="Cornell-Holmes-CV.pdf">CV</a>
+            <a href="https://orcid.org/0009-0003-9568-2728">ORCID</a>
+            <a href="mailto:cholme21@jhu.edu">cholme21@jhu.edu</a>
+            <a href="#papers-title">Papers</a>
+            <a href="#teaching-title">Teaching</a>
+            <a href="#talks-title">Talks</a>
+          </nav>
+        </div>
+        <img class="portrait" src="Cornell-Holmes-portrait.jpeg" alt="Cornell Holmes"
+             width="619" height="820" decoding="async">
+      </header>
+
+      <section aria-labelledby="papers-title">
+        <h2 id="papers-title">Papers and preprints</h2>
+        <ul class="entries" role="list">
+          <li>
+            <h3><a href="https://arxiv.org/abs/2604.16255">Multisymmetric functions on eventually constant cyclic graphs</a></h3>
+            <p class="entry-details">
+              <span>Radford Green, Cornell Holmes, and Mee Seong Im</span>
+              <span>To appear in the <cite>Journal of Combinatorics</cite>.</span>
+            </p>
+          </li>
+          <li>
+            <h3><a href="https://arxiv.org/abs/2606.16956">Multisymmetric polynomials on set-theoretic quiver representations</a></h3>
+            <p class="entry-details">Radford Green, Cornell Holmes, and Mee Seong Im</p>
+          </li>
+          <li>
+            <h3><a href="https://arxiv.org/abs/2608.16636">Nilpotent representations over equioriented cyclic quivers</a></h3>
+            <p class="entry-details">Cornell Holmes and Mee Seong Im</p>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="teaching-title">
+        <h2 id="teaching-title">Teaching</h2>
+        <ul class="entries" role="list">
+          <li>
+            <div class="entry-heading">
+              <h3>Johns Hopkins University – <a href="https://ep.jhu.edu/">Engineering for Professionals</a></h3>
+              <span class="entry-date">Summer and fall 2026</span>
+            </div>
+            <p class="entry-details">
+              <span>Teaching assistant for Calculus I and Calculus II</span>
+              <span>Learning assistant for Linear Algebra and Its Applications</span>
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="talks-title">
+        <h2 id="talks-title">Talks</h2>
+        <ul class="entries" role="list">
+          <li>
+            <div class="entry-heading">
+              <h3>Nilpotent representations of a cyclic quiver</h3>
+              <time class="entry-date" datetime="2026-11">November 2026</time>
+            </div>
+            <p class="entry-details">
+              <span>
+                <a href="https://math.columbian.gwu.edu/combinatorics-algebra-seminar-nilpotent-representations-cyclic-quiver">GWU–Howard Combinatorics &amp; Algebra Seminar</a>,
+                George Washington University
+              </span>
+            </p>
+          </li>
+          <li>
+            <div class="entry-heading">
+              <h3>Nilpotent matrix tuples and directed acyclic graphs</h3>
+              <time class="entry-date" datetime="2026-11">November 2026</time>
+            </div>
+            <p class="entry-details">
+              <span>
+                <a href="https://sites.google.com/view/jhu-mathclub/seminar">Undergraduate Mathematics Seminar</a>,
+                Johns Hopkins University
+              </span>
+            </p>
+          </li>
+          <li>
+            <div class="entry-heading">
+              <h3>Algebraic enumeration of eventually constant <i>k</i>-tuples</h3>
+              <time class="entry-date" datetime="2026-04">April 2026</time>
+            </div>
+            <p class="entry-details">
+              <span>
+                <a href="https://blogs.gwu.edu/ccas-knotsinwashington/historical-pages/kiw-53/">Knots in Washington 53</a>,
+                George Washington University
+              </span>
+              <span>Distinguished graduate speaker</span>
+            </p>
+            <img class="talk-photo" src="Cornell-Holmes-Knots-in-Washington.jpeg"
+                 alt="Cornell Holmes presenting a slide on the weight of eventually constant k-tuples"
+                 width="2497" height="1293" loading="lazy" decoding="async">
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
